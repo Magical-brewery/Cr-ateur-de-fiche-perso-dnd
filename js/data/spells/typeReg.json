@@ -1,5 +1,11 @@
 {
     "Sort mineur (mage)": [1,2,3,4,5,6,7,8,9,10,11,12,14,15,16],
-    "Invocation": [1,2],
-    "Nécromancie": [3]
+    "Invocation": [1,2,9],
+    "Nécromancie": [3],
+    "Divination": [4],
+    "Enchantement": [5],
+    "Illusion": [6],
+    "évocation": [7,8,11,14],
+    "Transmutation": [10,12,15],
+    "Abjuration": [13]
 }

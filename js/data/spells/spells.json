@@ -84,34 +84,81 @@
         "Name": "Main du mage",
         "Type": "Invocation",
         "SecondType": "Sort mineur",
-        
+        "Castingtime": "1 action",
+        "Range": "9 mètres",
+        "Components": "V,S",
+        "Duration": "1 minute",
+        "Description": "Une main spectrale flottante apparaît à portée, en un point de votre choix. Elle persiste pendant toute la durée du sort ou jusqu'à ce que vous révoquiez le sort par une action. La main disparaît si elle s'éloigne à plus de 9 mètres de vous ou si vous relancez le sort. Vous pouvez utiliser votre action pour contrôler la main et vous en servir pour manipuler un objet, ouvrir une porte ou un récipient qui ne sont pas verrouillés, placer un objet dans un récipient ouvert ou l'en sortir ou bien verser le contenu d'une flasque. Vous pouvez déplacer la main d'un maximum de 9 mètres chaque fois que vous l'utilisez.La main ne peut pas attaquer, activer un objet magique, ni transporter plus de 5 kilos"
     },
     "10": {
         "Name": "Message",
-    
+        "Type": "Transmutation",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 action",
+        "Range": "36 mètres",
+        "Components": "V,S,M (un petit fil de cuivre)",
+        "Duration": "1 round",
+        "Description": "Vous pointez du doigt une créature à portée et murmurez un message. La cible (et elle seule) l'entend et peut répondre dans un murmure que vous êtes le seul à entendre. Vous pouvez lancer ce sort au travers d'un objet solide si vous connaissez bien la cible et savez qu'elle se trouve de l'autre côté de cet obstacle. Le sort est bloqué par un silence magique, 30 centimètres de pierre, 2,5 centimètres de métal ordinaire, une mince couche de plomb ou 90 centimètres de bois. Le sort n'a pas besoin de voyager en ligne directe, il peut contourner les angles et franchir les ouvertures"
     },
     "11": {
         "Name": "Poigne electrique",
+        "Type": "évocation",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 action",
+        "Range": "Contact",
+        "Components": "V,S",
+        "Duration": "Instantanée",
+        "Description": "La foudre jaillit de votre main et bondit sur la créature que vous tentez de toucher. Faites une attaque de sort au corps à corps contre la cible. Vous êtes avantagé lors du jet d'attaque si votre cible porte une armure métallique. Si vous touchez la cible, elle subit 1d8 dégâts de foudre et ne peut pas effectuer de réaction avant le début de son prochain tour. Les dégâts du sort augmentent de 1d8 quand vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8)."
     
     },
     "12": {
         "Name": "Prestidigitation",
-    
+        "Type": "Transmutation",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 action",
+        "Range": "3 mètres",
+        "Components": "V,S",
+        "Duration": "jusqu'à 1 heure",
+        "Description": "Ce sort est un sort mineur basique que les incantateurs novices utilisent pour s'entraîner. Vous l'utilisez pour créer à portée l'un des effets magiques suivants: Vous créez un effet sensoriel immédiat et inoffensif, comme une pluie d'étincelles, un coup de vent, de faibles notes de musique ou une odeur étrange. OU Vous allumez ou éteignez instantanément une chandelle. une torche ou un petit feu de camp. OU Vous nettoyez ou salissez instantanément un objet ne fai-sant pas plus de 30 décimètres cubes. OU Vous refroidissez, réchauffez ou aromatisez jusqu'à 30 décimètres cubes de matière non vivante pendant 1 heure. OU Vous faites apparaître une couleur, une petite marque ou un symbole sur un objet ou une surface pendant 1 heure. OU Vous créez un colifichet non magique ou une image illu-soire tenant dans votre main, qui persiste jusqu'à la fin de votre prochain tour."
     },
     "13": {
         "Name": "Protection contre les armes",
-    
+        "Type": "Abjuration",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 action",
+        "Range": "Psersonnelle",
+        "Components": "V,S",
+        "Duration": "1 round",
+        "Description": "Vous tendez la main et tracez un symbole de protection dans les airs. Jusqu'à la fin de votre prochain tour, vous êtes résistant aux dégâts perforants, contondants et tranchants découlant d'une attaque armée"    
     },
     "14": {
         "Name": "Rayon de givre",
-    
+        "Type": "évocation",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 action",
+        "Range": "18 mètres",
+        "Components": "V,S",
+        "Duration": "Instantanée",
+        "Description":"Un rayon de lumière d'un blanc bleuté file vers une créature à portée. Faites une attaque de sort à distance contre la cible. Si vous la touchez, elle subit 1d8 dégâts de froid et sa vitesse est réduite de 3 mètres jusqu'au début de votre prochain tour. Les dégâts du sort augmentent de 1d8 quand vous atteignez le niveau 5 (2d8), le niveau 11 (3d8) et le niveau 17 (4d8)."
     },
     "15": {
         "Name": "Réparation",
-    
+        "Type": "Transmutation",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 minute",
+        "Range": "Contact",
+        "Components": "V,S,M (deux magnétites)",
+        "Duration": "Instantanée",
+        "Description": "Ce sort répare un objet cassé ou déchiré en un seul point, comme un maillon de chaîne cassé, deux moitiés d'une clef brisée, une cape déchirée ou une outre de vin qui fuit. Pour cela, vous devez toucher l'objet et la cassure ou la déchirure ne doit pas mesurer plus de 30 centimètres dans chaque dimension. Le problème se répare et il n'en reste plus trace. Le sort permet de réparer un objet magique ou un artificiel, mais pas de restaurer sa magie."
     },
     "16": {
         "Name": "Trait de feu",
-    
+        "Type": "évocation",
+        "SecondType": "Sort mineur",
+        "Castingtime": "1 action",
+        "Range": "36 mètres",
+        "Components": "V,S",
+        "Duration": "Instantanée",
+        "Description": "Vous lancez un trait enflammé sur une créature ou un objet à portée. Faites un jet d'attaque de sort contre la cible. Si vous touchez, elle subit 1d10 dégâts de feu. Si le sort touche un objet inflammable qui n'est ni porté ni transporté, il s'embrase. Les dégâts du sort augmentent de 1d10 quand vous atteignez le niveau 5 (2d10), le niveau 11 (3d10) et le niveau 17 (4d10)."
     }
 }

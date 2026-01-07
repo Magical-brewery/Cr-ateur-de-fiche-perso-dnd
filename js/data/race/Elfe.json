@@ -27,12 +27,24 @@
         "Ascendance féérique":"Vous avez l'avantage aux jets de sauvegarde contre le charme, et la magie ne peut pas vous endormir.",
         "Transe":"Au lieu de dormir, vous méditez profondément, restant semi-conscient, pendant 4 heures par jour. (Vous obtenez les mêmes bénéfices qu'un sommeil normal)."
     },
+    "LanguageProficiencies": ["Commun","Elfe"],
     "SelectableTraits": {
         "Sort mineur": {
             "description":"Vous connaissez un sort de votre choix issu de la liste des sorts mineurs de magicien. La caractéristique pour lancer ce sort est l'INT.",
             "type":"spell",
             "options":{
-                "typeReg":"Sort mineur (mage)"
+                "spellType":{
+                    "EQ":"Sort mineur"
+                }
+            }
+        },
+        "Langue additionnelle": {
+            "description":"Vous pouvez parler, lire et écrire une langue supplémentaire de votre choix.",
+            "type":"language",
+            "options":{
+                "Languages": {
+                    "NEQ":["Commun","Elfe"]
+                }
             }
         }
     },
@@ -45,7 +57,7 @@
             "Raceinfos": {
                 "speed": 10.5
             },
-            "Other Traits": {
+            "OtherTraits": {
                 "Cachette Naturelle":"Vous pouvez tenter de vous dissimuler même lorsque vous êtes légèrement obscurci par des éléments naturels, tels que le feuillage, la pluie ou la neige ou tout autre élément naturel."
             }
         },
@@ -53,11 +65,16 @@
             "statModifiers": {
                 "CHA": 1
             },
-            "WeaponProficiencies": ["épée courte","arc court","rapière","fléau"],
-            "Other Traits": {
-                "Vision dans le noir supérieure":"Vous pouvez voir dans l'obscurité jusqu'à 24 mètres.",
-                "Magie des drows":"Vous connaissez le sort Lumière. À 3e niveau, vous pouvez lancer le sort Obscurité une fois par jour. À 5e niveau, vous pouvez lancer le sort Faerie Fire une fois par jour. Le CHA est votre caractéristique de lancement de sorts pour ces sorts."
+            "WeaponProficiencies": ["Rapière","épée courte","Arabalète de poing"],
+            "OtherTraits": {
+                "Magie des drows":"Vous connaissez le sort mineur lumières dansantes. Quand vous atteignez le niveau 3, vous pouvez aussi lancer lueurs féeriques. Vous devez terminer un repos long avant de pouvoir relancer ce sort ainsi. Quand vous atteignez le niveau 5, vous pouvez également lancer ténèbres. Vous devez terminer un repos long avant de pouvoir relancer ce sort ainsi. Vous utilisez le Charisme comme caractéristique incantatoire pour tous ces sorts."
+            },
+            "Raceinfos": {
+                "nightVision": 36
+            },
+            "Debuffs": {
+                "Sensibilité à la lumière":"Vous êtes désavantagé lors des jets d'attaque et des tests de Sagesse (Perception) basés sur la vue lorsque vous, votre cible ou ce que vous tentez de percevoir se trouve sous la lumière directe du soleil."
             }
-        },
+        }
     }
 }
