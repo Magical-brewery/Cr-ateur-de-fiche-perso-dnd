@@ -1,0 +1,63 @@
+{
+    "Name": "Elfe",
+    "Default_names": {
+        "Male": ["Adran", "Aelar", "Aramil", "Arannis", "Aust", "Beiro", "Berrian", "Carric", "Enialis", "Erdan", "Erevan", "Galinndan", "Hadarai", "Heian", "Himo", "Immeral", "Ivellios", "Laucian", "Mindartis", "Paelias", "Peren", "Quarion", "Riardon", "Rolen", "Soveliss", "Thamior", "Tharivol", "Theren", "Varis"],
+        "Female": ["Adrie", "Althaea", "Anastrianna", "Andraste", "Antinua", "Bethrynna", "Birel", "Caelynn", "Drusilia", "Enna", "Felosial", "Ielenia", "Jelenneth", "Keyleth", "Leshanna", "Lia", "Meriele", "Mialee", "Naivara", "Quelenna", "Quillathe", "Sariel", "Shanairra", "Shava", "Silaqui", "Theirastra", "Thia", "Vadania", "Valanthe", "Xanaphie"],
+        "Family": ["Amakiir (Fleurdegemme)", "Amastacia (Fleurstellaire)", "Galanodel (Murmurlunaire)", "Holimion (Roséededimant)", "Ilphelkiir (boutondegemme)" ,"Liadon (Feuilleargent)", "Meliamne (Pieddechêne)", "Naïlo (Brisenocturne)", "Siannodel (Ruisseaulunaire)", "Xiloscient (Petald'or)"]
+    },
+    "Raceinfos":{
+        "Age":{
+            "min": 100,
+            "max": 750
+        },
+        "Height":{
+            "min": 1.5,
+            "max": 1.9
+        },
+        "speed": 9,
+        "nightVision": 18
+    },
+    "statModifiers": {
+        "DEX": 2,
+        "INT": 1
+    },
+    "Mastery": ["Perception"],
+    "WeaponProficiencies": ["Arc long","Arc court","épée courte","épée longue"],
+    "OtherTraits":{
+        "Ascendance féérique":"Vous avez l'avantage aux jets de sauvegarde contre le charme, et la magie ne peut pas vous endormir.",
+        "Transe":"Au lieu de dormir, vous méditez profondément, restant semi-conscient, pendant 4 heures par jour. (Vous obtenez les mêmes bénéfices qu'un sommeil normal)."
+    },
+    "SelectableTraits": {
+        "Sort mineur": {
+            "description":"Vous connaissez un sort de votre choix issu de la liste des sorts mineurs de magicien. La caractéristique pour lancer ce sort est l'INT.",
+            "type":"spell",
+            "options":{
+                "typeReg":"Sort mineur (mage)"
+            }
+        }
+    },
+    "Languages":["Commun","Elfe"],
+    "Sub-races": {
+        "Elfe sylvestre": {
+            "statModifiers": {
+                "WIS": 1
+            },
+            "Raceinfos": {
+                "speed": 10.5
+            },
+            "Other Traits": {
+                "Cachette Naturelle":"Vous pouvez tenter de vous dissimuler même lorsque vous êtes légèrement obscurci par des éléments naturels, tels que le feuillage, la pluie ou la neige ou tout autre élément naturel."
+            }
+        },
+        "Elfe noir (Drow)": {
+            "statModifiers": {
+                "CHA": 1
+            },
+            "WeaponProficiencies": ["épée courte","arc court","rapière","fléau"],
+            "Other Traits": {
+                "Vision dans le noir supérieure":"Vous pouvez voir dans l'obscurité jusqu'à 24 mètres.",
+                "Magie des drows":"Vous connaissez le sort Lumière. À 3e niveau, vous pouvez lancer le sort Obscurité une fois par jour. À 5e niveau, vous pouvez lancer le sort Faerie Fire une fois par jour. Le CHA est votre caractéristique de lancement de sorts pour ces sorts."
+            }
+        },
+    }
+}

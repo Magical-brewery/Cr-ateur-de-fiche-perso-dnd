@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <script src="./js/main.js"></script>
+    <title>Générateur de fiche perso</title>
+</head>
+<body>
+    <h1>Générateur de fiche perso</h1>
+    <div>
+        <p class="center-text">Bienvenue sur le générateur de fiche perso pour Donjons et Dragons (V0.1)!</p>
+        <p class="center-text"> Cet outil suit les étapes du <a href="https://dndstore.wizards.com/eu/fr/product/1001495/2024-player-s-handbook-digital-physical-bundle">player handbook</a> dans l'ordre officiel</p>
+    </div>
+    <section>
+        <h2>Infos personnelles</h2>
+        <form class="center-text">
+            <label for="uname">Nom du joueur:</label>
+            <input type="text" id="uname" name="uname" required><br><br>
+
+            <input type="button" value="prochain (race)" class="next-section-btn" name="pinf-next">
+        </form>
+    </section>
+    <br><hr name="race"><br>
+    <section name="race">
+        <h2>Race</h2>
+        <p>Nous vous conseillons de vous renseigner sur les comportements de chaque races dans DND afin de meiux faire votre choix</p>
+        <form>
+            <select name="races" id="races"></select>
+            <h3>traits raciaux</h3>
+            <section name="sous-race">
+                <h4>Sous race</h4>
+            </section>
+            <div id="traits-raciaux"></div>
+            <input type="button" value="prochain (classe)" class="next-section-btn">
+        </form>
+    </section>
+
+
+    <br><hr name="classe"><br>
+    <section name="classe">
+        <h2>Classe</h2>
+        <form>
+            <select name="classes" id="classes"></select>
+            <h3>Table de progression</h3>
+            <table name="Tprogress"></table>
+            <h3>Aptitudes de classes</h3>
+            <div id="traits-classe"></div>
+            <input type="button" value="prochain (caractéristiques)" class="next-section-btn">
+        </form>
+    </section>
+    <br><hr name="car"><br>
+    <section name="car">
+        <h2>Caractéristiques</h2>
+        <form>
+            <p>Choisissez une méthode pour déterminer vos caractéristiques :</p>
+            <input type="radio" id="standard" name="carac-method" value="standard" checked>
+            <label for="standard">Méthode standard (15, 14, 13, 12, 10, 8)</label><br>
+            <input type="radio" id="points" name="carac-method" value="points">
+            <label for="points">Méthode par points</label><br>
+            <input type="radio" id="roll" name="carac-method" value="roll">
+            <label for="roll">Lancer de dés (4d6, enlevant le plus bas)</label><br><br>
+
+            <div id="default-char">
+                <table>
+                    <tr>
+                        <th>Force:</th>
+                        <td><label for="force">15</label><input type="radio" name="force" id="force15" value="15"></td>
+                        <td><label for="force">14</label><input type="radio" name="force" id="force14" value="14"></td>
+                        <td><label for="force">13</label><input type="radio" name="force" id="force13" value="13"></td>
+                        <td><label for="force">12</label><input type="radio" name="force" id="force12" value="12"></td>
+                        <td><label for="force">10</label><input type="radio"name="force" id="force10" value="10"></td>
+                        <td><label for="force">8</label><input type="radio" name="force" id="force8" value="8"></td>
+                    </tr>
+                    <tr>
+                        <th>Dextérité:</th>
+                        <td><label for="dext">15</label><input type="radio" name="dext" id="dext15" value="15"></td>
+                        <td><label for="dext">14</label><input type="radio" name="dext" id="dext14" value="14"></td>
+                        <td><label for="dext">13</label><input type="radio" name="dext" id="dext13" value="13"></td>
+                        <td><label for="dext">12</label><input type="radio" name="dext" id="dext12" value="12"></td>
+                        <td><label for="dext">10</label><input type="radio"name="dext" id="dext10" value="10"></td>
+                        <td><label for="dext">8</label><input type="radio" name="dext" id="dext8" value="8"></td>
+                    </tr>
+                    <tr>
+                        <th>Constitution:</th>
+                        <td><label for="const">15</label><input type="radio" name="const" id="const15" value="15"></td>
+                        <td><label for="const">14</label><input type="radio" name="const" id="const14" value="14"></td>
+                        <td><label for="const">13</label><input type="radio" name="const" id="const13" value="13"></td>
+                        <td><label for="const">12</label><input type="radio" name="const" id="const12" value="12"></td>
+                        <td><label for="const">10</label><input type="radio"name="const" id="const10" value="10"></td>
+                        <td><label for="const">8</label><input type="radio" name="const" id="const8" value="8"></td>
+                    </tr>
+                    <tr>
+                        <th>Intelligence:</th>
+                        <td><label for="intel">15</label><input type="radio" name="intel" id="intel15" value="15"></td>
+                        <td><label for="intel">14</label><input type="radio" name="intel" id="intel14" value="14"></td>
+                        <td><label for="intel">13</label><input type="radio" name="intel" id="intel13" value="13"></td>
+                        <td><label for="intel">12</label><input type="radio" name="intel" id="intel12" value="12"></td>
+                        <td><label for="intel">10</label><input type="radio"name="intel" id="intel10" value="10"></td>
+                        <td><label for="intel">8</label><input type="radio" name="intel" id="intel8" value="8"></td>
+                    </tr>
+                    <tr>
+                        <th>Sagesse:</th>
+                        <td><label for="sage">15</label><input type="radio" name="sage" id="sage15" value="15"></td>
+                        <td><label for="sage">14</label><input type="radio" name="sage" id="sage14" value="14"></td>
+                        <td><label for="sage">13</label><input type="radio" name="sage" id="sage13" value="13"></td>
+                        <td><label for="sage">12</label><input type="radio" name="sage" id="sage12" value="12"></td>
+                        <td><label for="sage">10</label><input type="radio"name="sage" id="sage10" value="10"></td>
+                        <td><label for="sage">8</label><input type="radio" name="sage" id="sage8" value="8"></td>
+                    </tr>
+                    <tr>
+                        <th>Charisme:</th>
+                        <td><label for="char">15</label><input type="radio" name="char" id="char15" value="15"></td>
+                        <td><label for="char">14</label><input type="radio" name="char" id="char14" value="14"></td>
+                        <td><label for="char">13</label><input type="radio" name="char" id="char13" value="13"></td>
+                        <td><label for="char">12</label><input type="radio" name="char" id="char12" value="12"></td>
+                        <td><label for="char">10</label><input type="radio"name="char" id="char10" value="10"></td>
+                        <td><label for="char">8</label><input type="radio" name="char" id="char8" value="8"></td>
+                    </tr>
+                </table>
+            </div>
+            <div id="points-buy-char">
+                <p>Vous avez 27 points à dépenser pour vos caractéristiques. Les coûts sont les suivants :</p>
+                <ul>
+                    <li>8 : 0 points</li>
+                    <li>9 : 1 point</li>
+                    <li>10 : 2 points</li>
+                    <li>11 : 3 points</li>
+                    <li>12 : 4 points</li>
+                    <li>13 : 5 points</li>
+                    <li>14 : 7 points</li>
+                    <li>15 : 9 points</li>
+                </ul>
+                <p>budget restant: <span id="points-restants">27</span></p>
+                <table>
+                    <tr>
+                        <th>Force:</th>
+                        <td id="force-points-buy-display">8</td>
+                        <td><input type="number" id="force-points-buy" name="force-points" value="0" min="0" max="15"></td>
+                    </tr>
+                    <tr>
+                        <th>Dextérité:</th>
+                        <td id="dext-points-buy-display">8</td>
+                        <td><input type="number" id="dext-points-buy" name="dext-points" value="0" min="0" max="15"></td>
+                    </tr>
+                    <tr>
+                        <th>Constitution:</th>
+                        <td id="const-points-buy-display">8</td>
+                        <td><input type="number" id="const-points-buy" name="const-points" value="0" min="0" max="15"></td>
+                    </tr>
+                    <tr>
+                        <th>Intelligence:</th>
+                        <td id="intel-points-buy-display">8</td>
+                        <td><input type="number" id="intel-points-buy" name="intel-points" value="0" min="0" max="15"></td>
+                    </tr>
+                    <tr>
+                        <th>Sagesse:</th>
+                        <td id="sage-points-buy-display">8</td>
+                        <td><input type="number" id="sage-points-buy" name="sage-points" value="0" min="0" max="15"></td>
+                    </tr>
+                    <tr>
+                        <th>Charisme:</th>
+                        <td id="char-points-buy-display">8</td>
+                        <td><input type="number" id="char-points-buy" name="char-points" value="0" min="0" max="15"></td>
+                    </tr>
+                </table>
+            </div>
+            <div id="random-roll-char">
+                <p>Cliquez sur les bouton ci-dessous pour lancer vos dés et déterminer vos caractéristiques. une chance par char</p>
+                <p><b>Atention le roll bloque le changement de méthode</b></p>
+                <table>
+                    <tr>
+                        <th>Force:</th>
+                        <td id="force-roll-display">-</td>
+                        <td><input type="button" id="force-roll-button" value="Lancer les dés"></td>
+                    </tr>
+                    <tr>
+                        <th>Dextérité:</th>
+                        <td id="dext-roll-display">-</td>
+                        <td><input type="button" id="dext-roll-button" value="Lancer les dés"></td>
+                    </tr>
+                    <tr>
+                        <th>Constitution:</th>
+                        <td id="const-roll-display">-</td>
+                        <td><input type="button" id="const-roll-button" value="Lancer les dés"></td>
+                    </tr>
+                    <tr>
+                        <th>Intelligence:</th>
+                        <td id="intel-roll-display">-</td>
+                        <td><input type="button" id="intel-roll-button" value="Lancer les dés"></td>
+                    </tr>
+                    <tr>
+                        <th>Sagesse:</th>
+                        <td id="sage-roll-display">-</td>
+                        <td><input type="button" id="sage-roll-button" value="Lancer les dés"></td>
+                    </tr>
+                    <tr>
+                        <th>Charisme:</th>
+                        <td id="char-roll-display">-</td>
+                        <td><input type="button" id="char-roll-button" value="Lancer les dés"></td>
+                    </tr>
+                </table>
+            </div>
+
+            <input type="button" value="Prochain (compétences)" class="next-section-btn">
+        </form>
+    </section>
+
+</body>
+</html>

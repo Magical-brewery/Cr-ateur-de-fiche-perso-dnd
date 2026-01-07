@@ -1,0 +1,29 @@
+h1, h2, h3, h4{
+    text-align: center;
+    font-weight: bold;
+}
+
+section{
+    margin: 10px;
+    padding: 10px;
+    border-style: solid;
+}
+
+section::after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.center-text{
+    text-align: center;
+}
+
+.next-section-btn{
+    display: inline-block;
+    float: right;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    /* si vous préférez sans float : utilisez `display:inline-block` et mettez
+       `text-align:right` sur le parent contenant */
+}
